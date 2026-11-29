@@ -84,7 +84,7 @@ VescToOdom::VescToOdom(const rclcpp::NodeOptions & options)
 
   // create tf broadcaster
   if (publish_tf_) {
-    tf_pub_.reset(new tf2_ros::TransformBroadcaster(this));
+    tf_pub_.reset(new tf2_ros::TransformBroadcaster(*this));
   }
 
   // subscribe to vesc state and. optionally, servo command
